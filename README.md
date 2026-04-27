@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Olá, eu sou Bruno Alvares
 
-<!--
-**brunoalvaress1/brunoalvaress1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Front-End / Full Stack em evolução
+🎓 Engenharia de Software
+🚀 Criador da Prime Pages
+📍 São Paulo - Brasil
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* HTML
+* CSS
+* JavaScript
+* React
+* Bootstrap
+* Supabase
+* Git / GitHub
+
+## 📌 Projetos em destaque
+
+🔹 Sistema de Controle de Frota
+🔹 Portfólio Profissional
+🔹 Prime Pages (Sites para empresas)
+🔹 Loja Online / E-commerce
+
+## 🌐 Links
+
+📁 Portfólio: https://brunoalvaress1.github.io/portifolio
+🏢 Prime Pages: https://brunoalvaress1.github.io/prime-pages
+💼 LinkedIn: linkedin.com/in/bruno-alvares-5b9b61298
+
+## 📫 Contato
+
+brunoavr213@gmail.com
+
+(55) 19 99912-0418
